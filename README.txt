@@ -1,3 +1,4 @@
+
 ================================
 1.) Make sure you have Ollama(pull a model) & python / pip installed 
 2.) Run 'AI Counsel.bat' as an administrator
@@ -5,6 +6,7 @@
 4.) Sometimes server(app.py) gets stuck from too many HTTP requests. 
 	(press any key in the terminal to push it along although.. 
 	When it gets stuck the bots can start to halucinate & lose context..) 
+5.) Don't ask the A.I About D.B Cooper
 
 Limerita Deep Research v2.1 (WORK IN PROGRESS)
 Local Multi-Agent Research System with Democratic Voting
